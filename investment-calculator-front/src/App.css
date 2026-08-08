@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  background: #fafafa;
+  color: #222;
+}
+input,
+select,
+button {
+  padding: 6px 10px;
+  font-size: 14px;
+}
+button {
+  cursor: pointer;
+}
+table {
+  background: #fff;
+}
+th {
+  background: #f0f0f0;
+}
